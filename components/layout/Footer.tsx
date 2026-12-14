@@ -114,7 +114,8 @@ export const Footer = () => {
               { href: "/help", label: "Help Center" },
               { href: "/account", label: "Account Management" },
               { href: "/faq", label: "FAQ" },
-              { href: "/contact", label: "Contact Support" },
+              { href: "mailto:support@farbeyond.dev", label: "Contact Support" },
+              { href: "mailto:contact@farbeyond.dev", label: "Contact Us" },
               { href: "/report", label: "Report Issues" }
             ]} 
           />
